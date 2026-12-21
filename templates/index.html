@@ -1,0 +1,47 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dice Roller Game</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+            background-color : white;
+        }
+        h1 {
+            
+            color: #333;
+        }
+
+        img {
+            display: block;
+            margin: 0 auto;
+            width: 200px;
+        }
+        form{
+            margin-top: 20px;
+        }
+        input{
+            padding: 20px 60px;
+            font-size: 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+    </style>    
+</head>
+<body>
+    <h1>Dice Roller Game</h1>
+    <form action="/roll" method="POST">
+        <img src="../static/{{ dice_img}}" alt="Dice">
+        <br>
+        
+        <input type="submit" value="Roll">
+        
+    </form>
+</body>
+</html>
